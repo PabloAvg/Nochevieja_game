@@ -40,7 +40,7 @@ h2,p{margin:0}
 .score-unit{font-size:12px;font-weight:800;letter-spacing:.1em}
 .challenge-type{text-align:center;color:#8e411d;font-size:10px;font-weight:800;letter-spacing:.12em;margin-bottom:12px}
 .mission-card{min-height:209px;background:linear-gradient(145deg,#8b172a,#5f1020);color:#fff9e9;border:1px solid var(--challenge-accent,#e2b65f);border-radius:8px;padding:28px 23px;display:flex;align-items:center;position:relative;overflow:hidden}
-.mission-card:after{content:"✳";position:absolute;color:#ffe1a10d;font-size:190px;line-height:1;right:-30px;bottom:-75px;pointer-events:none}
+.mission-card:after{content:"";position:absolute;width:170px;height:170px;right:-30px;bottom:-75px;background:#ffe1a10d;clip-path:polygon(50% 0%,60% 35%,85% 15%,65% 40%,100% 50%,65% 60%,85% 85%,60% 65%,50% 100%,40% 65%,15% 85%,35% 60%,0% 50%,35% 40%,15% 15%,40% 35%);pointer-events:none}
 .mission-text{font-family:"Playfair Display",Georgia,serif;font-size:clamp(22px,5vw,29px);line-height:1.25;max-width:410px;position:relative;z-index:1}
 .instruction{font-size:11px;color:#705b55;margin:17px 0;text-align:center}.instruction span{color:#a46419}
 .answers{display:grid;gap:8px;margin-top:16px}
