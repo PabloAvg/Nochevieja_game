@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#630d1e">
+  <meta name="description" content="Preguntas y misiones para celebrar el Año Nuevo Garfes en familia.">
+  <title>Año nuevo Garfes</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="festive-decor" aria-hidden="true">
+    <div class="lights">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="firework firework-one"></div>
+    <div class="firework firework-two"></div>
+    <div class="confetti">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <span class="party-icon party-icon-one">🎉</span>
+    <span class="party-icon party-icon-two">✦</span>
+  </div>
+  <main class="app">
+    <h1 class="game-title"><span>Año nuevo</span> <em>Garfes</em></h1>
+    <section class="game" aria-label="Tu partida">
+      <div class="score">
+        <span class="score-label">PUNTUACIÓN</span>
+        <div><strong id="score">0</strong> <span class="score-unit">PTS</span></div>
+      </div>
+
+      <p id="challenge-type" class="challenge-type"></p>
+      <div id="mission-card" class="mission-card">
+        <p id="mission" class="mission-text">Preparando tu misión...</p>
+      </div>
+
+      <p id="instruction" class="instruction"><span aria-hidden="true">✦</span> Cuando la completes, enséñasela a la mesa.</p>
+      <div id="answers" class="answers" aria-label="Respuestas"></div>
+      <p id="answer-feedback" class="answer-feedback" role="status"></p>
+      <button id="complete" class="button button-primary" type="button"><span>¡MISIÓN COMPLETADA!</span><span aria-hidden="true">↗</span></button>
+      <button id="next" class="button button-primary" type="button" hidden>CONTINUAR <span aria-hidden="true">↗</span></button>
+      <button id="change" class="button button-secondary" type="button"><span aria-hidden="true">↻</span> CAMBIAR RETO</button>
+      <p id="cooldown" class="cooldown"></p>
+      <button id="reset" class="reset-button" type="button">Reiniciar juego</button>
+      <p id="storage-warning" class="storage-warning" role="alert" hidden>No se ha podido guardar la partida en este navegador. Podrás jugar, pero perderás el progreso al recargar.</p>
+    </section>
+
+  </main>
+
+  <dialog id="celebration" aria-labelledby="celebration-title">
+    <div class="celebration-effects" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="dialog-content celebration-content">
+      <span class="celebration-icon" aria-hidden="true">✦</span>
+      <p class="eyebrow">¡A CELEBRAR!</p>
+      <h2 id="celebration-title">¡Misión cumplida!</h2>
+      <p id="celebration-message">La mesa da fe. ¡Buen trabajo!</p>
+      <p class="points"><strong id="celebration-points">+200</strong> <small>PUNTOS</small></p>
+      <button id="close-celebration" class="button celebration-button" type="button">CONTINUAR <span aria-hidden="true">↗</span></button>
+    </div>
+  </dialog>
+
+  <dialog id="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-description">
+    <form id="reset-form" class="dialog-content">
+      <h2 id="reset-title">Reiniciar juego</h2>
+      <p id="reset-description">Escribe «REINICIAR» para reiniciar todo tu juego. Perderás tu puntuación y el historial de misiones y preguntas.</p>
+      <label class="reset-label" for="reset-confirmation">Escribe REINICIAR</label>
+      <input id="reset-confirmation" type="text" autocomplete="off" spellcheck="false">
+      <button id="confirm-reset" class="button button-primary" type="submit" disabled>REINICIAR JUEGO</button>
+      <button id="cancel-reset" class="button button-secondary" type="button">CANCELAR</button>
+    </form>
+  </dialog>
+</body>
+</html>
